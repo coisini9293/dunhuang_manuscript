@@ -48,3 +48,16 @@ RUNTIME/logs/
 *.tiff
 *.webp
 *.pdf
+
+# Public demo site assets are part of the Railway deployment.
+!web/
+!web/**/
+!web/**/*.png
+!web/**/*.jpg
+!web/**/*.jpeg
+!web/**/*.tif
+!web/**/*.tiff
+!web/**/*.webp
+!web/**/*.pdf
+!web/**/*.mp4
+!web/**/*.webm
