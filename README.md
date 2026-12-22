@@ -33,6 +33,19 @@ image.
 - AutoHDR integration: `SOURCE/server_app/repo/adapters/autohdr_official/`
 - AutoHDR pipeline: `SOURCE/src/AutoHDR/infer_pipeline.py`
 
+## Online demo
+
+`web/` is the current public site. `main.py` serves that site and answers the
+page API with saved replay images and the saved G2075 evidence sample. The
+demo does not load stitching or DiffHDR weights.
+
+```bash
+PORT=8080 python main.py
+```
+
+Railway should start the same command and read the port from `PORT`. A push to
+the branch connected in Railway redeploys the site.
+
 ## Reproducibility and disclosure
 
 Review dependencies, licenses, and data-access permissions before running or
